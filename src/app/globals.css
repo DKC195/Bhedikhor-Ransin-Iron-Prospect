@@ -1,0 +1,75 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brochure-bg: #faf9f6;
+  --brochure-paper: #fffef9;
+  --brochure-ink: #1a1a1a;
+  --brochure-accent: #8b4513;
+  --brochure-border: #d4c4a8;
+}
+
+body {
+  background: var(--brochure-bg);
+  color: var(--brochure-ink);
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+.brochure-page {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem 2.5rem;
+  background: var(--brochure-paper);
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+  min-height: 100vh;
+}
+
+.brochure-section {
+  margin-bottom: 2rem;
+  break-inside: avoid;
+}
+
+.brochure-section h2 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--brochure-accent);
+  border-bottom: 2px solid var(--brochure-border);
+  padding-bottom: 0.35rem;
+  margin-bottom: 0.75rem;
+}
+
+.brochure-section h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-top: 1rem;
+  margin-bottom: 0.4rem;
+}
+
+.brochure-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+  margin: 0.75rem 0;
+}
+
+.brochure-table th,
+.brochure-table td {
+  border: 1px solid var(--brochure-border);
+  padding: 0.5rem 0.6rem;
+  text-align: left;
+}
+
+.brochure-table th {
+  background: #e8e0d5;
+  font-weight: 600;
+}
+
+.brochure-table tr:nth-child(even) {
+  background: #f8f6f2;
+}
+
+.brochure-table .grade-high { color: #0d5c0d; font-weight: 600; }
+.brochure-table .grade-good { color: #1a6b1a; }
+.brochure-table .grade-medium { color: #8b6914; }
+.brochure-table .grade-low { color: #6b4a0a; }
